@@ -1,0 +1,50 @@
+/* Position: static, initial, inherit,
+relative, absolute, fixed, sticky */
+
+.parent {
+  background: grey;
+  min-height: 40vh;
+  padding: 1rem;
+  font-size: 2rem;
+
+  position: relative;
+}
+
+.parent > div {
+  min-height: 150px;
+}
+
+.c1 {
+  background: red;
+}
+
+.c2 {
+  background: green;
+  /* position: relative;
+  left: 50px;
+  right: ; 
+  top: 50px;
+  bottom: ; */
+
+  /* position: absolute;
+  left: 50px;
+  right: ; 
+  top: ; 
+  bottom: 50px; */
+
+  /* position: fixed;
+  left: 50px; 
+  right: 30px;
+    top: 30px;
+  bottom: 30px; */
+
+  position: sticky;
+  /* left:; */
+  /* right:; */
+  top: 0;
+  /* bottom:; */
+}
+
+.c3 {
+  background: blue;
+}

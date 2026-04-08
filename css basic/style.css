@@ -1,0 +1,100 @@
+/*html {
+  font-size: 1px;
+}
+.em {
+  font-size: 20px;
+}
+.em div {
+  font-size: 2em;
+}*/
+
+/* p {
+  color: green !important;
+} */
+
+/* p {
+  color: blue !important;
+} */
+
+/* section {
+  background: black;
+  color: white;
+}
+
+ id selector 
+
+#fifth {
+  color: red;
+}
+
+ class selector 
+
+.pg {
+  color: aqua;
+} */
+
+/* descendant selector 
+section p {
+  color: green;
+  text-decoration: line-through;
+}*/
+
+/* child (>) */
+/* section > p {
+  text-decoration: underline;
+  font-size: 32px;
+} */
+
+/*section > div > p {
+  text-decoration: underline;
+  font-size: 32px;
+}*/
+
+/* Adjacent (+) 
+section + p {
+  font-size: 32px;
+}*/
+
+/* Sibling (~) 
+section ~ p {
+  font-size: 20px;
+  background-color: blue;
+}*/
+
+/* Attribute selector 
+[href] {
+  font-size: 32px;
+  text-decoration: none;
+}
+
+[href="contact.html"] {
+  color: red;
+}*/
+
+/* sudo element selector 
+p::first-line {
+  color: red;
+}
+
+p::first-letter {
+  font-size: 32px;
+  text-transform: uppercase;
+}
+
+a::before {
+  content: "hi ";
+}
+
+a::after {
+  content: " after";
+}*/
+
+/* sude class selector 
+a:hover {
+  font-size: 32px;
+  color: red;
+}*/
+
+p:nth-child(even) {
+  color: red;
+}
